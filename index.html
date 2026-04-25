@@ -1,12 +1,9 @@
 <!doctype html>
-<html lang="id">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Executive Property Surabaya</title>
-
-<!-- SEO -->
+<html lang="id" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  
+  <!-- SEO -->
 <meta name="description" content="Executive Property Surabaya - Jual, beli, dan sewa properti terbaik di Surabaya. Rumah, apartemen, dan investasi properti terpercaya.">
 <meta name="keywords" content="property surabaya, jual rumah surabaya, apartemen surabaya, agen properti surabaya">
 <link rel="canonical" href="https://executiveproperti.com">
@@ -16,110 +13,643 @@
 <meta property="og:description" content="Temukan properti impian Anda di Surabaya bersama Executive Property.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://executiveproperti.com">
-
-<!-- Performance -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Outfit&display=swap" rel="stylesheet">
-
-<script src="https://cdn.tailwindcss.com"></script>
-
-<style>
-body { background:#050505; color:white; font-family:'Outfit'; }
-.gold { color:#d4a126; }
-.btn { background:#d4a126; color:black; padding:12px 24px; border-radius:999px; font-weight:bold; }
-</style>
-
-<!-- Schema -->
-<script type="application/ld+json">
-{
-"@context": "https://schema.org",
-"@type": "RealEstateAgent",
-"name": "Executive Property Surabaya",
-"url": "https://executiveproperti.com",
-"telephone": "082234837411",
-"address": {
-"@type": "PostalAddress",
-"addressLocality": "Surabaya",
-"addressCountry": "ID"
+  <title>Executive Property Surabaya</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Outfit:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        gold: { 50:'#fdf9ef', 100:'#f9f0d3', 200:'#f2dfa5', 300:'#e9c96d', 400:'#e2b53e', 500:'#d4a126', 600:'#b8841c', 700:'#946219', 800:'#794f1b', 900:'#64411b' },
+        dark: { 50:'#f6f6f6', 100:'#e7e7e7', 200:'#d1d1d1', 300:'#b0b0b0', 400:'#888', 500:'#6d6d6d', 600:'#5d5d5d', 700:'#4f4f4f', 800:'#1a1a1a', 900:'#0d0d0d', 950:'#050505' }
+      }
+    }
+  }
 }
+
+</script>
+  <style>
+  html, body { height: 100%; margin: 0; }
+  .font-display { font-family: 'Playfair Display', serif; }
+  .font-body { font-family: 'Outfit', sans-serif; }
+  .gold-gradient { background: linear-gradient(135deg, #d4a126 0%, #e9c96d 50%, #d4a126 100%); }
+  .text-gold-gradient { background: linear-gradient(135deg, #e9c96d, #d4a126, #e2b53e); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .hero-bg { background: linear-gradient(160deg, #050505 0%, #1a1a1a 40%, #0d0d0d 100%); }
+  .card-hover { transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+  .card-hover:hover { transform: translateY(-8px); box-shadow: 0 20px 60px rgba(212,161,38,0.15); }
+  .fade-up { opacity: 0; transform: translateY(30px); animation: fadeUp 0.7s ease forwards; }
+  @keyframes fadeUp { to { opacity: 1; transform: translateY(0); } }
+  @keyframes shimmer { 0% { background-position: -200% center; } 100% { background-position: 200% center; } }
+  .shimmer-line { background: linear-gradient(90deg, transparent 0%, rgba(212,161,38,0.3) 50%, transparent 100%); background-size: 200% 100%; animation: shimmer 3s infinite; }
+  .nav-link { position: relative; }
+  .nav-link::after { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 2px; background: #d4a126; transition: width 0.3s ease; }
+  .nav-link:hover::after { width: 100%; }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+  .float-anim { animation: float 4s ease-in-out infinite; }
+  .listing-img { background: linear-gradient(135deg, #1a1a1a, #2a2a2a); display:flex; align-items:center; justify-content:center; }
+  .stat-card { border: 1px solid rgba(212,161,38,0.2); }
+  .stat-card:hover { border-color: rgba(212,161,38,0.6); }
+  .scroll-smooth { scroll-behavior: smooth; }
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-track { background: #0d0d0d; }
+  ::-webkit-scrollbar-thumb { background: #d4a126; border-radius: 4px; }
+</style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full font-body bg-dark-950 text-white overflow-auto scroll-smooth"><!-- Navigation -->
+  <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500" style="background:rgba(5,5,5,0.85);backdrop-filter:blur(12px);border-bottom:1px solid rgba(212,161,38,0.1)">
+   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16 sm:h-20">
+     <div class="flex items-center gap-2 sm:gap-3">
+      <div class="w-8 h-8 sm:w-10 sm:h-10 gold-gradient rounded-lg flex items-center justify-center">
+       <svg width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="#0d0d0d" stroke-width="2.5">
+        <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6" />
+       </svg>
+      </div>
+      <div><span id="nav-brand" class="font-display text-sm sm:text-lg font-bold text-gold-gradient">Executive Property</span> <span class="block text-[9px] sm:text-[10px] tracking-[3px] uppercase text-gold-400/70">Surabaya</span>
+      </div>
+     </div>
+     <div class="hidden lg:flex items-center gap-8"><a href="#beranda" class="nav-link text-sm text-gray-300 hover:text-gold-400 transition">Beranda</a> <a href="#tentang" class="nav-link text-sm text-gray-300 hover:text-gold-400 transition">Tentang</a> <a href="#listing" class="nav-link text-sm text-gray-300 hover:text-gold-400 transition">Listing</a> <a href="#layanan" class="nav-link text-sm text-gray-300 hover:text-gold-400 transition">Layanan</a> <a href="#kontak" class="nav-link text-sm text-gray-300 hover:text-gold-400 transition">Kontak</a> <a href="#kontak" class="gold-gradient text-dark-900 px-5 py-2 rounded-full text-sm font-semibold hover:opacity-90 transition">Hubungi Kami</a>
+     </div><button id="mobile-toggle" class="lg:hidden text-gold-400" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')"> <i data-lucide="menu" style="width:24px;height:24px"></i> </button>
+    </div>
+   </div>
+   <div id="mobile-menu" class="hidden lg:hidden border-t border-gold-400/10 bg-dark-950/95 backdrop-blur-lg">
+    <div class="px-4 py-4 space-y-3"><a href="#beranda" class="block text-sm text-gray-300 hover:text-gold-400" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Beranda</a> <a href="#tentang" class="block text-sm text-gray-300 hover:text-gold-400" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Tentang</a> <a href="#listing" class="block text-sm text-gray-300 hover:text-gold-400" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Listing</a> <a href="#layanan" class="block text-sm text-gray-300 hover:text-gold-400" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Layanan</a> <a href="#kontak" class="block text-sm text-gray-300 hover:text-gold-400" onclick="document.getElementById('mobile-menu').classList.add('hidden')">Kontak</a>
+    </div>
+   </div>
+  </nav><!-- Hero Section -->
+  <section id="beranda" class="hero-bg relative overflow-hidden" style="min-height:100%"><!-- Decorative elements -->
+   <div class="absolute inset-0 opacity-[0.03]" style="background-image:url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2260%22 height=%2260%22><rect width=%2260%22 height=%2260%22 fill=%22none%22 stroke=%22%23d4a126%22 stroke-width=%220.5%22/></svg>');background-size:60px 60px"></div>
+   <div class="absolute top-20 right-10 w-64 h-64 rounded-full opacity-5" style="background:radial-gradient(circle,#d4a126,transparent 70%)"></div>
+   <div class="absolute bottom-20 left-10 w-96 h-96 rounded-full opacity-[0.03]" style="background:radial-gradient(circle,#d4a126,transparent 70%)"></div>
+   <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center" style="min-height:100%;padding-top:100px;padding-bottom:60px">
+    <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+     <div class="fade-up">
+      <div class="flex items-center gap-3 mb-6">
+       <div class="shimmer-line h-[1px] w-12"></div><span class="text-gold-400 text-xs tracking-[4px] uppercase font-medium">Premium Real Estate</span>
+      </div>
+      <h1 id="hero-title" class="font-display text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold leading-[1.1] mb-6">Temukan <span class="text-gold-gradient">Properti Impian</span> Anda di Surabaya</h1>
+      <p id="hero-subtitle" class="text-gray-400 text-base sm:text-lg max-w-xl mb-8 leading-relaxed">Agen properti terpercaya di Surabaya dengan pengalaman lebih dari 15 tahun. Kami membantu Anda menemukan rumah, apartemen, dan properti komersial terbaik.</p>
+      <div class="flex flex-col sm:flex-row gap-4 mb-12"><a href="#listing" class="gold-gradient text-dark-900 px-8 py-3.5 rounded-full font-semibold text-center hover:opacity-90 transition inline-flex items-center justify-center gap-2"> <i data-lucide="search" style="width:18px;height:18px"></i> Lihat Listing </a> <a href="#kontak" class="border border-gold-400/30 text-gold-400 px-8 py-3.5 rounded-full font-semibold text-center hover:bg-gold-400/10 transition inline-flex items-center justify-center gap-2"> <i data-lucide="phone" style="width:18px;height:18px"></i> Konsultasi Gratis </a>
+      </div><!-- Stats -->
+      <div class="grid grid-cols-3 gap-4 sm:gap-6">
+       <div class="stat-card rounded-xl p-3 sm:p-4 bg-dark-900/50 text-center transition-all duration-300">
+        <div class="font-display text-2xl sm:text-3xl font-bold text-gold-400">
+         500+
+        </div>
+        <div class="text-gray-500 text-xs sm:text-sm mt-1">
+         Properti Terjual
+        </div>
+       </div>
+       <div class="stat-card rounded-xl p-3 sm:p-4 bg-dark-900/50 text-center transition-all duration-300">
+        <div class="font-display text-2xl sm:text-3xl font-bold text-gold-400">
+         15+
+        </div>
+        <div class="text-gray-500 text-xs sm:text-sm mt-1">
+         Tahun Pengalaman
+        </div>
+       </div>
+       <div class="stat-card rounded-xl p-3 sm:p-4 bg-dark-900/50 text-center transition-all duration-300">
+        <div class="font-display text-2xl sm:text-3xl font-bold text-gold-400">
+         98%
+        </div>
+        <div class="text-gray-500 text-xs sm:text-sm mt-1">
+         Klien Puas
+        </div>
+       </div>
+      </div>
+     </div><!-- Hero Visual -->
+     <div class="hidden lg:flex justify-center items-center fade-up" style="animation-delay:0.3s">
+      <div class="relative">
+       <div class="w-80 h-96 rounded-2xl border border-gold-400/20 bg-gradient-to-br from-dark-800 to-dark-900 flex items-center justify-center float-anim overflow-hidden">
+        <div class="absolute inset-0 opacity-10" style="background:linear-gradient(45deg,transparent 30%,rgba(212,161,38,0.3) 50%,transparent 70%)"></div>
+        <svg class="relative z-10" width="120" height="120" viewbox="0 0 24 24" fill="none" stroke="#d4a126" stroke-width="0.8" opacity="0.6">
+         <path d="M3 21h18M5 21V7l7-4 7 4v14" /><rect x="9" y="13" width="6" height="8" rx="0.5" /><rect x="9" y="8" width="2.5" height="2.5" rx="0.3" /><rect x="12.5" y="8" width="2.5" height="2.5" rx="0.3" />
+        </svg>
+       </div>
+       <div class="absolute -top-4 -right-4 w-24 h-24 rounded-xl gold-gradient opacity-10 blur-sm"></div>
+       <div class="absolute -bottom-4 -left-4 w-32 h-32 rounded-full border border-gold-400/20"></div>
+      </div>
+     </div>
+    </div>
+   </div><!-- Scroll indicator -->
+   <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-50"><span class="text-[10px] tracking-[3px] uppercase text-gold-400/60">Scroll</span>
+    <div class="w-5 h-8 rounded-full border border-gold-400/30 flex justify-center pt-1.5">
+     <div class="w-1 h-2 bg-gold-400 rounded-full" style="animation:float 2s ease-in-out infinite"></div>
+    </div>
+   </div>
+  </section><!-- Search Bar -->
+  <section class="relative z-20 -mt-8 sm:-mt-0 px-4">
+   <div class="max-w-5xl mx-auto bg-dark-800 border border-gold-400/15 rounded-2xl p-4 sm:p-6 shadow-2xl" style="margin-top:-30px">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+     <div><label class="text-[11px] text-gold-400/70 uppercase tracking-wider mb-1.5 block">Tipe Properti</label> <select class="w-full bg-dark-900 border border-dark-600 rounded-lg px-3 py-2.5 text-sm text-gray-300 focus:border-gold-400 focus:outline-none transition"> <option>Semua Tipe</option> <option>Rumah</option> <option>Apartemen</option> <option>Ruko</option> <option>Tanah</option> <option>Villa</option> </select>
+     </div>
+     <div><label class="text-[11px] text-gold-400/70 uppercase tracking-wider mb-1.5 block">Lokasi</label> <select class="w-full bg-dark-900 border border-dark-600 rounded-lg px-3 py-2.5 text-sm text-gray-300 focus:border-gold-400 focus:outline-none transition"> <option>Semua Lokasi</option> <option>Surabaya Barat</option> <option>Surabaya Timur</option> <option>Surabaya Selatan</option> <option>Surabaya Pusat</option> <option>Sidoarjo</option> </select>
+     </div>
+     <div><label class="text-[11px] text-gold-400/70 uppercase tracking-wider mb-1.5 block">Harga</label> <select class="w-full bg-dark-900 border border-dark-600 rounded-lg px-3 py-2.5 text-sm text-gray-300 focus:border-gold-400 focus:outline-none transition"> <option>Semua Harga</option> <option>&lt; 1 Miliar</option> <option>1 - 3 Miliar</option> <option>3 - 5 Miliar</option> <option>&gt; 5 Miliar</option> </select>
+     </div>
+     <div class="flex items-end"><button class="w-full gold-gradient text-dark-900 px-6 py-2.5 rounded-lg font-semibold hover:opacity-90 transition inline-flex items-center justify-center gap-2"> <i data-lucide="search" style="width:16px;height:16px"></i> Cari Properti </button>
+     </div>
+    </div>
+   </div>
+  </section><!-- About Section -->
+  <section id="tentang" class="py-20 sm:py-28 px-4">
+   <div class="max-w-7xl mx-auto">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+     <div>
+      <div class="flex items-center gap-3 mb-4">
+       <div class="shimmer-line h-[1px] w-12"></div><span class="text-gold-400 text-xs tracking-[4px] uppercase">Tentang Kami</span>
+      </div>
+      <h2 id="about-title" class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">Partner <span class="text-gold-gradient">Terpercaya</span> untuk Investasi Properti Anda</h2>
+      <p id="about-text" class="text-gray-400 leading-relaxed mb-6">Executive Property Surabaya adalah agen properti premium yang berfokus pada pasar properti di Surabaya dan sekitarnya. Dengan tim profesional berpengalaman, kami memberikan layanan terbaik untuk jual, beli, dan sewa properti.</p>
+      <p class="text-gray-400 leading-relaxed mb-8">Komitmen kami adalah membantu setiap klien menemukan properti yang sesuai dengan kebutuhan dan budget, dengan proses yang transparan dan efisien.</p>
+      <div class="grid grid-cols-2 gap-4">
+       <div class="flex items-start gap-3">
+        <div class="w-10 h-10 rounded-lg bg-gold-400/10 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="shield-check" style="width:20px;height:20px;color:#d4a126"></i>
+        </div>
+        <div>
+         <div class="text-sm font-semibold text-white">
+          Legal Aman
+         </div>
+         <div class="text-xs text-gray-500">
+          Sertifikat terjamin
+         </div>
+        </div>
+       </div>
+       <div class="flex items-start gap-3">
+        <div class="w-10 h-10 rounded-lg bg-gold-400/10 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="trending-up" style="width:20px;height:20px;color:#d4a126"></i>
+        </div>
+        <div>
+         <div class="text-sm font-semibold text-white">
+          ROI Tinggi
+         </div>
+         <div class="text-xs text-gray-500">
+          Investasi menguntungkan
+         </div>
+        </div>
+       </div>
+       <div class="flex items-start gap-3">
+        <div class="w-10 h-10 rounded-lg bg-gold-400/10 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="users" style="width:20px;height:20px;color:#d4a126"></i>
+        </div>
+        <div>
+         <div class="text-sm font-semibold text-white">
+          Tim Profesional
+         </div>
+         <div class="text-xs text-gray-500">
+          Berpengalaman 15+ tahun
+         </div>
+        </div>
+       </div>
+       <div class="flex items-start gap-3">
+        <div class="w-10 h-10 rounded-lg bg-gold-400/10 flex items-center justify-center flex-shrink-0 mt-0.5"><i data-lucide="headphones" style="width:20px;height:20px;color:#d4a126"></i>
+        </div>
+        <div>
+         <div class="text-sm font-semibold text-white">
+          Support 24/7
+         </div>
+         <div class="text-xs text-gray-500">
+          Siap membantu Anda
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+     <div class="flex justify-center">
+      <div class="relative">
+       <div class="w-full max-w-sm h-80 sm:h-96 rounded-2xl border border-gold-400/15 bg-gradient-to-br from-dark-800 to-dark-900 flex items-center justify-center overflow-hidden">
+        <div class="text-center p-8">
+         <div class="w-20 h-20 mx-auto gold-gradient rounded-2xl flex items-center justify-center mb-4">
+          <svg width="40" height="40" viewbox="0 0 24 24" fill="none" stroke="#0d0d0d" stroke-width="2">
+           <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6" />
+          </svg>
+         </div>
+         <div class="font-display text-xl font-bold text-gold-gradient mb-2">
+          Sejak 2009
+         </div>
+         <p class="text-gray-500 text-sm">Melayani Surabaya dan sekitarnya</p>
+        </div>
+       </div>
+       <div class="absolute -z-10 -bottom-3 -right-3 w-full h-full rounded-2xl border border-gold-400/10"></div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section><!-- Featured Listings -->
+  <section id="listing" class="py-20 sm:py-28 px-4 bg-dark-900/50">
+   <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+     <div class="flex items-center justify-center gap-3 mb-4">
+      <div class="shimmer-line h-[1px] w-12"></div><span class="text-gold-400 text-xs tracking-[4px] uppercase">Listing Unggulan</span>
+      <div class="shimmer-line h-[1px] w-12"></div>
+     </div>
+     <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold">Properti <span class="text-gold-gradient">Pilihan</span> Kami</h2>
+    </div><!-- Filter Tabs -->
+    <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-10" id="filter-tabs"><button class="filter-btn active-filter px-5 py-2 rounded-full text-sm font-medium transition-all duration-300" data-filter="all">Semua</button> <button class="filter-btn px-5 py-2 rounded-full text-sm font-medium transition-all duration-300" data-filter="rumah">Rumah</button> <button class="filter-btn px-5 py-2 rounded-full text-sm font-medium transition-all duration-300" data-filter="apartemen">Apartemen</button> <button class="filter-btn px-5 py-2 rounded-full text-sm font-medium transition-all duration-300" data-filter="ruko">Ruko</button> <button class="filter-btn px-5 py-2 rounded-full text-sm font-medium transition-all duration-300" data-filter="tanah">Tanah</button>
+    </div><!-- Listings Grid -->
+    <div id="listings-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+    </div>
+   </div>
+  </section><!-- Services Section -->
+  <section id="layanan" class="py-20 sm:py-28 px-4">
+   <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+     <div class="flex items-center justify-center gap-3 mb-4">
+      <div class="shimmer-line h-[1px] w-12"></div><span class="text-gold-400 text-xs tracking-[4px] uppercase">Layanan Kami</span>
+      <div class="shimmer-line h-[1px] w-12"></div>
+     </div>
+     <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold">Solusi <span class="text-gold-gradient">Properti</span> Lengkap</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+     <div class="card-hover bg-dark-800 border border-gold-400/10 rounded-2xl p-6 text-center group">
+      <div class="w-14 h-14 mx-auto gold-gradient rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform"><i data-lucide="home" style="width:26px;height:26px;color:#0d0d0d"></i>
+      </div>
+      <h3 class="font-display text-lg font-bold mb-2">Jual Properti</h3>
+      <p class="text-gray-500 text-sm leading-relaxed">Bantu pasarkan dan jual properti Anda dengan harga terbaik di pasar.</p>
+     </div>
+     <div class="card-hover bg-dark-800 border border-gold-400/10 rounded-2xl p-6 text-center group">
+      <div class="w-14 h-14 mx-auto gold-gradient rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform"><i data-lucide="key" style="width:26px;height:26px;color:#0d0d0d"></i>
+      </div>
+      <h3 class="font-display text-lg font-bold mb-2">Beli Properti</h3>
+      <p class="text-gray-500 text-sm leading-relaxed">Temukan properti sesuai kebutuhan dan budget Anda bersama kami.</p>
+     </div>
+     <div class="card-hover bg-dark-800 border border-gold-400/10 rounded-2xl p-6 text-center group">
+      <div class="w-14 h-14 mx-auto gold-gradient rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform"><i data-lucide="repeat" style="width:26px;height:26px;color:#0d0d0d"></i>
+      </div>
+      <h3 class="font-display text-lg font-bold mb-2">Sewa Properti</h3>
+      <p class="text-gray-500 text-sm leading-relaxed">Layanan sewa properti dengan pilihan lokasi strategis di Surabaya.</p>
+     </div>
+     <div class="card-hover bg-dark-800 border border-gold-400/10 rounded-2xl p-6 text-center group">
+      <div class="w-14 h-14 mx-auto gold-gradient rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform"><i data-lucide="bar-chart-3" style="width:26px;height:26px;color:#0d0d0d"></i>
+      </div>
+      <h3 class="font-display text-lg font-bold mb-2">Konsultasi Investasi</h3>
+      <p class="text-gray-500 text-sm leading-relaxed">Konsultasi gratis untuk strategi investasi properti yang menguntungkan.</p>
+     </div>
+    </div>
+   </div>
+  </section><!-- Testimonials -->
+  <section class="py-20 sm:py-28 px-4 bg-dark-900/50">
+   <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+     <div class="flex items-center justify-center gap-3 mb-4">
+      <div class="shimmer-line h-[1px] w-12"></div><span class="text-gold-400 text-xs tracking-[4px] uppercase">Testimoni</span>
+      <div class="shimmer-line h-[1px] w-12"></div>
+     </div>
+     <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold">Kata <span class="text-gold-gradient">Klien</span> Kami</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+     <div class="card-hover bg-dark-800 border border-gold-400/10 rounded-2xl p-6">
+      <div class="flex items-center gap-1 mb-4"><i data-lucide="star" style="width:16px;height:16px;color:#d4a126;fill:#d4a126"></i> <i data-lucide="star" style="width:16px;height:16px;color:#d4a126;fill:#d4a126"></i> <i data-lucide="star" style="width:16px;height:16px;color:#d4a126;fill:#d4a126"></i> <i data-lucide="star" style="width:16px;height:16px;color:#d4a126;fill:#d4a126"></i> <i data-lucide="star" style="width:16px;height:16px;color:#d4a126;fill:#d4a126"></i>
+      </div>
+      <p class="text-gray-400 text-sm leading-relaxed mb-5">"Sangat profesional dan membantu sekali. Dalam waktu 2 bulan rumah impian kami sudah ditemukan. Proses cepat dan transparan!"</p>
+      <div class="flex items-center gap-3">
+       <div class="w-10 h-10 rounded-full gold-gradient flex items-center justify-center text-dark-900 font-bold text-sm">
+        BH
+       </div>
+       <div>
+        <div class="text-sm font-semibold">
+         Budi Hartono
+        </div>
+        <div class="text-xs text-gray-500">
+         Pembeli Rumah - Citraland
+        </div>
+       </div>
+      </div>
+     </div>
+     <div class="card-hover bg-dark-800 border border-gold-400/10 rounded-2xl p-6">
+      <div class="flex items-center gap-1 mb-4"><i data-lucide="star" style="width:16px;height:16px;color:#d4a126;fill:#d4a126"></i> <i data-lucide="star" style="width:16px;height:16px;color:#d4a126;fill:#d4a126"></i> <i data-lucide="star" style="width:16px;height:16px;color:#d4a126;fill:#d4a126"></i> <i data-lucide="star" style="width:16px;height:16px;color:#d4a126;fill:#d4a126"></i> <i data-lucide="star" style="width:16px;height:16px;color:#d4a126;fill:#d4a126"></i>
+      </div>
+      <p class="text-gray-400 text-sm leading-relaxed mb-5">"Tim Executive Property sangat ramah dan sabar menjelaskan semua detail. Apartemen yang kami beli nilainya sudah naik 30%!"</p>
+      <div class="flex items-center gap-3">
+       <div class="w-10 h-10 rounded-full gold-gradient flex items-center justify-center text-dark-900 font-bold text-sm">
+        SW
+       </div>
+       <div>
+        <div class="text-sm font-semibold">
+         Sari Wulandari
+        </div>
+        <div class="text-xs text-gray-500">
+         Investor - Pakuwon Mall
+        </div>
+       </div>
+      </div>
+     </div>
+     <div class="card-hover bg-dark-800 border border-gold-400/10 rounded-2xl p-6">
+      <div class="flex items-center gap-1 mb-4"><i data-lucide="star" style="width:16px;height:16px;color:#d4a126;fill:#d4a126"></i> <i data-lucide="star" style="width:16px;height:16px;color:#d4a126;fill:#d4a126"></i> <i data-lucide="star" style="width:16px;height:16px;color:#d4a126;fill:#d4a126"></i> <i data-lucide="star" style="width:16px;height:16px;color:#d4a126;fill:#d4a126"></i> <i data-lucide="star" style="width:16px;height:16px;color:#d4a126;fill:#d4a126"></i>
+      </div>
+      <p class="text-gray-400 text-sm leading-relaxed mb-5">"Jual ruko di Surabaya Barat lewat Executive Property prosesnya sangat mudah. Harga jual sesuai harapan. Highly recommended!"</p>
+      <div class="flex items-center gap-3">
+       <div class="w-10 h-10 rounded-full gold-gradient flex items-center justify-center text-dark-900 font-bold text-sm">
+        AT
+       </div>
+       <div>
+        <div class="text-sm font-semibold">
+         Andi Tjipto
+        </div>
+        <div class="text-xs text-gray-500">
+         Penjual Ruko - Darmo
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section><!-- CTA Section -->
+  <section class="py-20 sm:py-28 px-4 relative overflow-hidden">
+   <div class="absolute inset-0 gold-gradient opacity-[0.03]"></div>
+   <div class="max-w-4xl mx-auto text-center relative z-10">
+    <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">Siap Menemukan Properti <span class="text-gold-gradient">Terbaik</span> Anda?</h2>
+    <p class="text-gray-400 text-lg mb-8 max-w-2xl mx-auto">Konsultasikan kebutuhan properti Anda bersama tim ahli kami. Gratis, tanpa komitmen.</p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center"><a href="#kontak" class="gold-gradient text-dark-900 px-10 py-4 rounded-full font-semibold hover:opacity-90 transition text-lg inline-flex items-center justify-center gap-2"> <i data-lucide="message-circle" style="width:20px;height:20px"></i> Hubungi Sekarang </a> <a href="https://wa.me/6282234837411" target="_blank" rel="noopener noreferrer" class="border border-green-500/40 text-green-400 px-10 py-4 rounded-full font-semibold hover:bg-green-500/10 transition text-lg inline-flex items-center justify-center gap-2">
+      <svg width="20" height="20" viewbox="0 0 24 24" fill="currentColor">
+       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" /><path d="M12 0C5.373 0 0 5.373 0 12c0 2.116.553 4.103 1.516 5.832L0 24l6.335-1.652A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-1.94 0-3.75-.574-5.262-1.558l-.378-.224-3.907 1.02 1.04-3.79-.247-.393A9.77 9.77 0 012.182 12c0-5.414 4.404-9.818 9.818-9.818S21.818 6.586 21.818 12 17.414 21.818 12 21.818z" />
+      </svg> WhatsApp </a>
+    </div>
+   </div>
+  </section><!-- Contact Section -->
+  <section id="kontak" class="py-20 sm:py-28 px-4 bg-dark-900/50">
+   <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+     <div class="flex items-center justify-center gap-3 mb-4">
+      <div class="shimmer-line h-[1px] w-12"></div><span class="text-gold-400 text-xs tracking-[4px] uppercase">Kontak</span>
+      <div class="shimmer-line h-[1px] w-12"></div>
+     </div>
+     <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold">Hubungi <span class="text-gold-gradient">Kami</span></h2>
+    </div>
+    <div class="grid lg:grid-cols-2 gap-10"><!-- Contact Info -->
+     <div class="space-y-6">
+      <div class="flex items-start gap-4 bg-dark-800 border border-gold-400/10 rounded-xl p-5">
+       <div class="w-12 h-12 rounded-lg gold-gradient flex items-center justify-center flex-shrink-0"><i data-lucide="map-pin" style="width:22px;height:22px;color:#0d0d0d"></i>
+       </div>
+       <div>
+        <h4 class="font-semibold mb-1">Alamat Kantor</h4>
+        <p id="contact-address" class="text-gray-400 text-sm">Jl. Raya Jemursari No.123, Surabaya, Jawa Timur 60237</p>
+       </div>
+      </div>
+      <div class="flex items-start gap-4 bg-dark-800 border border-gold-400/10 rounded-xl p-5">
+       <div class="w-12 h-12 rounded-lg gold-gradient flex items-center justify-center flex-shrink-0"><i data-lucide="phone" style="width:22px;height:22px;color:#0d0d0d"></i>
+       </div>
+       <div>
+        <h4 class="font-semibold mb-1">Telepon</h4>
+        <p id="contact-phone" class="text-gray-400 text-sm">0819-3910-7676</p>
+        <p class="text-gray-400 text-sm">0822-3483-7411</p>
+       </div>
+      </div>
+      <div class="flex items-start gap-4 bg-dark-800 border border-gold-400/10 rounded-xl p-5">
+       <div class="w-12 h-12 rounded-lg gold-gradient flex items-center justify-center flex-shrink-0"><i data-lucide="mail" style="width:22px;height:22px;color:#0d0d0d"></i>
+       </div>
+       <div>
+        <h4 class="font-semibold mb-1">Email</h4>
+        <p id="contact-email" class="text-gray-400 text-sm">info@executiveproperti.com</p>
+       </div>
+      </div>
+      <div class="flex items-start gap-4 bg-dark-800 border border-gold-400/10 rounded-xl p-5">
+       <div class="w-12 h-12 rounded-lg gold-gradient flex items-center justify-center flex-shrink-0"><i data-lucide="clock" style="width:22px;height:22px;color:#0d0d0d"></i>
+       </div>
+       <div>
+        <h4 class="font-semibold mb-1">Jam Operasional</h4>
+        <p class="text-gray-400 text-sm">Senin - Sabtu: 08:00 - 17:00</p>
+        <p class="text-gray-400 text-sm">Minggu: By Appointment</p>
+       </div>
+      </div>
+     </div><!-- Contact Form -->
+     <form id="contact-form" class="bg-dark-800 border border-gold-400/10 rounded-2xl p-6 sm:p-8 space-y-5">
+      <h3 class="font-display text-xl font-bold mb-2">Kirim Pesan</h3>
+      <div class="grid sm:grid-cols-2 gap-4">
+       <div><label for="cf-name" class="text-[11px] text-gold-400/70 uppercase tracking-wider mb-1.5 block">Nama</label> <input id="cf-name" type="text" placeholder="Nama lengkap" class="w-full bg-dark-900 border border-dark-600 rounded-lg px-4 py-2.5 text-sm text-gray-300 focus:border-gold-400 focus:outline-none transition placeholder:text-gray-600">
+       </div>
+       <div><label for="cf-phone" class="text-[11px] text-gold-400/70 uppercase tracking-wider mb-1.5 block">Telepon</label> <input id="cf-phone" type="tel" placeholder="08xx xxxx xxxx" class="w-full bg-dark-900 border border-dark-600 rounded-lg px-4 py-2.5 text-sm text-gray-300 focus:border-gold-400 focus:outline-none transition placeholder:text-gray-600">
+       </div>
+      </div>
+      <div><label for="cf-email" class="text-[11px] text-gold-400/70 uppercase tracking-wider mb-1.5 block">Email</label> <input id="cf-email" type="email" placeholder="email@contoh.com" class="w-full bg-dark-900 border border-dark-600 rounded-lg px-4 py-2.5 text-sm text-gray-300 focus:border-gold-400 focus:outline-none transition placeholder:text-gray-600">
+      </div>
+      <div><label for="cf-interest" class="text-[11px] text-gold-400/70 uppercase tracking-wider mb-1.5 block">Kebutuhan</label> <select id="cf-interest" class="w-full bg-dark-900 border border-dark-600 rounded-lg px-4 py-2.5 text-sm text-gray-300 focus:border-gold-400 focus:outline-none transition"> <option>Beli Rumah</option> <option>Jual Properti</option> <option>Sewa Properti</option> <option>Konsultasi Investasi</option> <option>Lainnya</option> </select>
+      </div>
+      <div><label for="cf-msg" class="text-[11px] text-gold-400/70 uppercase tracking-wider mb-1.5 block">Pesan</label> <textarea id="cf-msg" rows="4" placeholder="Ceritakan kebutuhan properti Anda..." class="w-full bg-dark-900 border border-dark-600 rounded-lg px-4 py-2.5 text-sm text-gray-300 focus:border-gold-400 focus:outline-none transition resize-none placeholder:text-gray-600"></textarea>
+      </div><button type="submit" class="w-full gold-gradient text-dark-900 py-3 rounded-lg font-semibold hover:opacity-90 transition inline-flex items-center justify-center gap-2"> <i data-lucide="send" style="width:16px;height:16px"></i> Kirim Pesan </button>
+      <div id="form-success" class="hidden text-green-400 text-sm text-center py-2 bg-green-400/10 rounded-lg">
+       ✓ Pesan berhasil dikirim! Kami akan segera menghubungi Anda.
+      </div>
+     </form>
+    </div>
+   </div>
+  </section><!-- Footer -->
+  <footer class="border-t border-gold-400/10 py-12 px-4">
+   <div class="max-w-7xl mx-auto">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
+     <div>
+      <div class="flex items-center gap-2 mb-4">
+       <div class="w-8 h-8 gold-gradient rounded-lg flex items-center justify-center">
+        <svg width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="#0d0d0d" stroke-width="2.5">
+         <path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6" />
+        </svg>
+       </div><span class="font-display text-sm font-bold text-gold-gradient">Executive Property</span>
+      </div>
+      <p class="text-gray-500 text-sm leading-relaxed">Agen properti premium di Surabaya. Solusi terpercaya untuk jual, beli, dan sewa properti.</p>
+     </div>
+     <div>
+      <h4 class="font-semibold text-sm mb-4 text-gold-400">Layanan</h4>
+      <ul class="space-y-2 text-sm text-gray-500">
+       <li><a href="#" class="hover:text-gold-400 transition">Jual Properti</a></li>
+       <li><a href="#" class="hover:text-gold-400 transition">Beli Properti</a></li>
+       <li><a href="#" class="hover:text-gold-400 transition">Sewa Properti</a></li>
+       <li><a href="#" class="hover:text-gold-400 transition">Konsultasi</a></li>
+	   <li><a href="#" class="hover:text-gold-400 transition">Join Agent</a></li>
+      </ul>
+     </div>
+     <div>
+      <h4 class="font-semibold text-sm mb-4 text-gold-400">Area Populer</h4>
+      <ul class="space-y-2 text-sm text-gray-500">
+       <li>Ahmad Yani</li>
+       <li>Pakuwon City</li>
+       <li>Graha Famili</li>
+       <li>Galaxy Mall Area</li>
+      </ul>
+     </div>
+     <div>
+      <h4 class="font-semibold text-sm mb-4 text-gold-400">Ikuti Kami</h4>
+      <div class="flex gap-3"><a href="#" class="w-9 h-9 rounded-lg border border-gold-400/20 flex items-center justify-center hover:bg-gold-400/10 transition"><i data-lucide="instagram" style="width:16px;height:16px;color:#d4a126"></i></a> <a href="#" class="w-9 h-9 rounded-lg border border-gold-400/20 flex items-center justify-center hover:bg-gold-400/10 transition"><i data-lucide="facebook" style="width:16px;height:16px;color:#d4a126"></i></a> <a href="#" class="w-9 h-9 rounded-lg border border-gold-400/20 flex items-center justify-center hover:bg-gold-400/10 transition"><i data-lucide="youtube" style="width:16px;height:16px;color:#d4a126"></i></a>
+      </div>
+     </div>
+    </div>
+    <div class="border-t border-gold-400/10 pt-6 text-center text-gray-600 text-xs">
+     © 2026 Executive Property Surabaya. All rights reserved.
+    </div>
+   </div>
+  </footer>
+  <script>
+// Listings data
+const listings = [
+  { id:1, type:'rumah', title:'Rumah Mewah Citraland', location:'Citraland, Surabaya Barat', price:'Rp 8,5 Miliar', bed:5, bath:4, area:'450 m²', tag:'Premium', emoji:'🏠' },
+  { id:2, type:'apartemen', title:'Apartemen Pakuwon Mall', location:'Pakuwon City, Surabaya Timur', price:'Rp 2,8 Miliar', bed:3, bath:2, area:'120 m²', tag:'Hot', emoji:'🏢' },
+  { id:3, type:'ruko', title:'Ruko Strategis Darmo', location:'Jl. Raya Darmo, Surabaya Pusat', price:'Rp 6,2 Miliar', bed:0, bath:2, area:'300 m²', tag:'Investasi', emoji:'🏪' },
+  { id:4, type:'rumah', title:'Cluster Modern Graha Famili', location:'Graha Famili, Surabaya Barat', price:'Rp 4,5 Miliar', bed:4, bath:3, area:'280 m²', tag:'Baru', emoji:'🏡' },
+  { id:5, type:'tanah', title:'Tanah Kavling Wiyung', location:'Wiyung, Surabaya Selatan', price:'Rp 3,2 Miliar', bed:0, bath:0, area:'600 m²', tag:'Strategis', emoji:'🌳' },
+  { id:6, type:'apartemen', title:'Penthouse Galaxy Mall', location:'Dharmahusada, Surabaya Timur', price:'Rp 12 Miliar', bed:4, bath:3, area:'350 m²', tag:'Eksklusif', emoji:'✨' },
+];
+
+function renderListings(filter='all') {
+  const grid = document.getElementById('listings-grid');
+  const filtered = filter === 'all' ? listings : listings.filter(l => l.type === filter);
+  grid.innerHTML = '';
+  filtered.forEach((l, i) => {
+    const card = document.createElement('div');
+    card.className = 'card-hover bg-dark-800 border border-gold-400/10 rounded-2xl overflow-hidden fade-up';
+    card.style.animationDelay = `${i * 0.1}s`;
+    card.innerHTML = `
+      <div class="listing-img h-48 relative">
+        <span class="text-6xl">${l.emoji}</span>
+        <span class="absolute top-3 left-3 gold-gradient text-dark-900 text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider">${l.tag}</span>
+        <span class="absolute top-3 right-3 bg-dark-900/80 backdrop-blur text-gold-400 text-[10px] font-medium px-3 py-1 rounded-full capitalize">${l.type}</span>
+      </div>
+      <div class="p-5">
+        <h3 class="font-display text-lg font-bold mb-1">${l.title}</h3>
+        <div class="flex items-center gap-1.5 text-gray-500 text-xs mb-3">
+          <i data-lucide="map-pin" style="width:12px;height:12px"></i>
+          ${l.location}
+        </div>
+        <div class="flex gap-3 mb-4 text-xs text-gray-400">
+          ${l.bed ? `<span class="flex items-center gap-1"><i data-lucide="bed-double" style="width:13px;height:13px;color:#d4a126"></i>${l.bed} KT</span>` : ''}
+          ${l.bath ? `<span class="flex items-center gap-1"><i data-lucide="bath" style="width:13px;height:13px;color:#d4a126"></i>${l.bath} KM</span>` : ''}
+          <span class="flex items-center gap-1"><i data-lucide="maximize" style="width:13px;height:13px;color:#d4a126"></i>${l.area}</span>
+        </div>
+        <div class="flex items-center justify-between pt-3 border-t border-dark-600">
+          <span class="font-display text-lg font-bold text-gold-400">${l.price}</span>
+          <button class="text-xs text-gold-400 border border-gold-400/30 px-3 py-1.5 rounded-full hover:bg-gold-400/10 transition">Detail</button>
+        </div>
+      </div>`;
+    grid.appendChild(card);
+  });
+  lucide.createIcons();
+}
+
+// Filter tabs
+document.getElementById('filter-tabs').addEventListener('click', e => {
+  const btn = e.target.closest('.filter-btn');
+  if (!btn) return;
+  document.querySelectorAll('.filter-btn').forEach(b => { b.classList.remove('active-filter'); b.style.background=''; b.style.color=''; });
+  btn.classList.add('active-filter');
+  renderListings(btn.dataset.filter);
+  updateFilterStyles();
+});
+
+function updateFilterStyles() {
+  document.querySelectorAll('.filter-btn').forEach(b => {
+    if (b.classList.contains('active-filter')) {
+      b.style.background = 'linear-gradient(135deg, #d4a126, #e9c96d)';
+      b.style.color = '#0d0d0d';
+    } else {
+      b.style.background = 'rgba(26,26,26,0.8)';
+      b.style.color = '#888';
+    }
+  });
+}
+
+// Contact form
+document.getElementById('contact-form').addEventListener('submit', e => {
+  e.preventDefault();
+  const success = document.getElementById('form-success');
+  success.classList.remove('hidden');
+  e.target.reset();
+  setTimeout(() => success.classList.add('hidden'), 4000);
+});
+
+// Navbar scroll effect
+let lastScroll = 0;
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('navbar');
+  const scroll = window.scrollY || document.documentElement.scrollTop;
+  nav.style.background = scroll > 50 ? 'rgba(5,5,5,0.95)' : 'rgba(5,5,5,0.85)';
+});
+
+// Initialize
+renderListings();
+updateFilterStyles();
+lucide.createIcons();
+
+// Element SDK
+const defaultConfig = {
+  background_color: '#050505',
+  surface_color: '#1a1a1a',
+  text_color: '#ffffff',
+  primary_action_color: '#d4a126',
+  secondary_action_color: '#888888',
+  font_family: 'Playfair Display',
+  font_size: 16,
+  brand_name: 'Executive Property Surabaya',
+  hero_title: 'Temukan Properti Impian Anda di Surabaya',
+  hero_subtitle: 'Agen properti terpercaya di Surabaya dengan pengalaman lebih dari 15 tahun. Kami membantu Anda menemukan rumah, apartemen, dan properti komersial terbaik.',
+  about_title: 'Partner Terpercaya untuk Investasi Properti Anda',
+  about_text: 'Executive Property Surabaya adalah agen properti premium yang berfokus pada pasar properti di Surabaya dan sekitarnya. Dengan tim profesional berpengalaman, kami memberikan layanan terbaik untuk jual, beli, dan sewa properti.',
+  contact_phone: '+62 31 567 8900',
+  contact_email: 'info@executiveproperty.co.id',
+  contact_address: 'Jl. Raya Darmo No. 123, Surabaya, Jawa Timur 60241'
+};
+
+async function onConfigChange(config) {
+  const c = key => config[key] || defaultConfig[key];
+
+  // Text updates
+  const heroTitle = document.getElementById('hero-title');
+  if (heroTitle) heroTitle.innerHTML = c('hero_title').replace(/(Properti Impian|Properti|Impian)/i, '<span class="text-gold-gradient">$1</span>');
+  const heroSub = document.getElementById('hero-subtitle');
+  if (heroSub) heroSub.textContent = c('hero_subtitle');
+  const aboutTitle = document.getElementById('about-title');
+  if (aboutTitle) aboutTitle.innerHTML = c('about_title').replace(/(Terpercaya|Partner)/i, '<span class="text-gold-gradient">$1</span>');
+  const aboutText = document.getElementById('about-text');
+  if (aboutText) aboutText.textContent = c('about_text');
+  const contactPhone = document.getElementById('contact-phone');
+  if (contactPhone) contactPhone.textContent = c('contact_phone');
+  const contactEmail = document.getElementById('contact-email');
+  if (contactEmail) contactEmail.textContent = c('contact_email');
+  const contactAddress = document.getElementById('contact-address');
+  if (contactAddress) contactAddress.textContent = c('contact_address');
+
+  // Font
+  const customFont = c('font_family');
+  const stack = `${customFont}, serif`;
+  document.querySelectorAll('.font-display').forEach(el => el.style.fontFamily = stack);
+
+  // Font size
+  const base = c('font_size');
+  document.querySelectorAll('h1').forEach(el => el.style.fontSize = `${base * 3.5}px`);
+  document.querySelectorAll('h2').forEach(el => el.style.fontSize = `${base * 2.5}px`);
+  document.querySelectorAll('p').forEach(el => el.style.fontSize = `${base}px`);
+}
+
+function mapToCapabilities(config) {
+  const c = key => config[key] || defaultConfig[key];
+  function mut(key) {
+    return { get: () => c(key), set: v => { config[key] = v; window.elementSdk.setConfig({ [key]: v }); } };
+  }
+  return {
+    recolorables: [mut('background_color'), mut('surface_color'), mut('text_color'), mut('primary_action_color'), mut('secondary_action_color')],
+    borderables: [],
+    fontEditable: mut('font_family'),
+    fontSizeable: mut('font_size')
+  };
+}
+
+function mapToEditPanelValues(config) {
+  const c = key => config[key] || defaultConfig[key];
+  return new Map([
+    ['brand_name', c('brand_name')],
+    ['hero_title', c('hero_title')],
+    ['hero_subtitle', c('hero_subtitle')],
+    ['about_title', c('about_title')],
+    ['about_text', c('about_text')],
+    ['contact_phone', c('contact_phone')],
+    ['contact_email', c('contact_email')],
+    ['contact_address', c('contact_address')]
+  ]);
+}
+
+if (window.elementSdk) {
+  window.elementSdk.init({ defaultConfig, onConfigChange, mapToCapabilities, mapToEditPanelValues });
 }
 </script>
-
-</head>
-
-<body>
-
-<!-- HERO -->
-<section class="min-h-screen flex items-center justify-center text-center px-4">
-
-<div>
-<h1 class="text-4xl md:text-6xl font-bold mb-6">
-Jual Beli Properti Surabaya <span class="gold">Premium</span>
-</h1>
-
-<p class="text-gray-400 max-w-xl mx-auto mb-8">
-Temukan rumah, apartemen, dan investasi terbaik di Surabaya bersama Executive Property.
-</p>
-
-<div class="flex flex-col md:flex-row gap-4 justify-center">
-
-<a href="#listing" class="btn">
-Lihat Listing
-</a>
-
-<a href="https://wa.me/6282234837411" target="_blank" class="border border-green-400 px-6 py-3 rounded-full">
-Konsultasi Properti Sekarang
-</a>
-
-</div>
-</div>
-
-</section>
-
-<!-- LISTING -->
-<section id="listing" class="py-20 text-center">
-<h2 class="text-3xl font-bold mb-10">Properti Pilihan</h2>
-
-<div class="grid md:grid-cols-3 gap-6 px-6">
-
-<div class="bg-gray-900 p-6 rounded-xl">
-<h3 class="font-bold">Rumah Citraland</h3>
-<p class="text-gray-400">Rp 8.5 M</p>
-</div>
-
-<div class="bg-gray-900 p-6 rounded-xl">
-<h3 class="font-bold">Apartemen Pakuwon</h3>
-<p class="text-gray-400">Rp 2.8 M</p>
-</div>
-
-<div class="bg-gray-900 p-6 rounded-xl">
-<h3 class="font-bold">Ruko Darmo</h3>
-<p class="text-gray-400">Rp 6.2 M</p>
-</div>
-
-</div>
-</section>
-
-<!-- CONTACT -->
-<section class="py-20 text-center">
-
-<h2 class="text-3xl font-bold mb-6">Hubungi Kami</h2>
-
-<p class="mb-4">📞 0822-3483-7411</p>
-<p class="mb-6">🌐 executiveproperti.com</p>
-
-<a href="https://wa.me/6282234837411" target="_blank" class="btn">
-Chat WhatsApp Sekarang
-</a>
-
-</section>
-
-<!-- FOOTER -->
-<footer class="text-center text-gray-500 py-6 border-t border-gray-800">
-© 2026 Executive Property Surabaya
-</footer>
-
-</body>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9f15c6da35a69a70',t:'MTc3NzA0MDcyMS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
